@@ -35,6 +35,7 @@ export default function Inspector({
   const [isPending, startTransition] = useTransition()
 
   function handleSave() {
+    if (!row) return
     setSaveError(null)
     startTransition(async () => {
       try {
